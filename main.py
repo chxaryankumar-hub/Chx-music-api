@@ -31,7 +31,7 @@ def root():
     return {
         "status": "ok",
         "service": "CHX Music API",
-        "yt_key_configured": bool(YT_API_KEY),
+        "yt_key_configured": bool(AIzaSyDkiU1gEV-xirnhjUlIiGo1Ms3koYFjoLU),
     }
 
 
