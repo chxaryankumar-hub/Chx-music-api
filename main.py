@@ -61,7 +61,7 @@ async def search_tracks(q: str = Query(..., min_length=1), max_results: int = 15
         "type": "video",
         "videoCategoryId": "10",  # Music category
         "maxResults": min(max(max_results, 1), 25),
-        "key": YT_API_KEY,
+        "key": AIzaSyDkiU1gEV-xirnhjUlIiGo1Ms3koYFjoLU,
     }
 
     async with httpx.AsyncClient(timeout=20.0) as client:
