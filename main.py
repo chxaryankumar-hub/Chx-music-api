@@ -16,9 +16,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-YT_API_KEY = os.getenv("YT_API_KEY", "").strip()
-CHX_USER_EMAIL = os.getenv("CHX_USER_EMAIL", "").strip()
-CHX_USER_PASSWORD = os.getenv("CHX_USER_PASSWORD", "").strip()
+YT_API_KEY = os.getenv("AIzaSyDkiU1gEV-xirnhjUlIiGo1Ms3koYFjoLU", "").strip()
+CHX_USER_EMAIL = os.getenv("chxfirebase@gmail.com", "").strip()
+CHX_USER_PASSWORD = os.getenv("CHXARYAN", "").strip()
 
 
 class LoginRequest(BaseModel):
