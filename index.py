@@ -43,15 +43,15 @@ class handler(BaseHTTPRequestHandler):
                 return self._send_json(400, {"error": "Missing query ?q="})
 
             # Optional Bearer token check if env credentials are set
-            req_email = os.getenv("CHX_USER_EMAIL", "").strip().lower()
-            req_pass = os.getenv("CHX_USER_PASSWORD", "")
+            req_email = os.getenv("chxfirebase@gmail.com", "").strip().lower()
+            req_pass = os.getenv("CHXARYAN", "")
             if req_email and req_pass:
                 auth = self.headers.get("Authorization", "")
                 token = auth.replace("Bearer ", "", 1).strip() if auth.startswith("Bearer ") else ""
                 if token not in TOKENS:
                     return self._send_json(401, {"error": "Unauthorized"})
 
-            api_key = os.getenv("YT_API_KEY", "").strip()
+            api_key = os.getenv("AIzaSyDkiU1gEV-xirnhjUlIiGo1Ms3koYFjoLU", "").strip()
             if not api_key:
                 return self._send_json(500, {"error": "YT_API_KEY missing in Vercel env"})
 
