@@ -64,7 +64,7 @@ class handler(BaseHTTPRequestHandler):
                     "videoEmbeddable": "true",
                     "maxResults": "18",
                     "q": q,
-                    "key": api_key,
+                    "key": AIzaSyDkiU1gEV-xirnhjUlIiGo1Ms3koYFjoLU,
                 })
                 url = f"https://www.googleapis.com/youtube/v3/search?{params}"
                 req = Request(url, headers={"User-Agent": "CHX-Music-API/1.0"})
